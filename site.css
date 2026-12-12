@@ -39,3 +39,8 @@ article p{font-size:.89rem;color:var(--muted);margin:0}
 @media(max-width:800px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:465px){.wrap{width:calc(100% - 32px)}.header{padding:15px 0}.brand img{width:29px;height:29px}.brand{font-size:.83rem;gap:6px}nav{gap:11px;font-size:.78rem}.desktop-break{display:none}.features{padding:38px 0}.grid{gap:8px}article{padding:15px;border-radius:15px}.visual{border-radius:16px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.button{transition:none}}
+.pricing{padding:0 0 48px;scroll-margin-top:24px}
+.pricing-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-bottom:16px}
+.pricing h3{margin-top:0}
+.pricing .price{color:inherit;font-size:clamp(1.75rem,5vw,2.5rem);font-weight:750;margin:5px 0}
+@media(max-width:465px){.header{flex-wrap:wrap}.pricing-grid{gap:8px}}
